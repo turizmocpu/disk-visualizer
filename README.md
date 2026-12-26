@@ -3,7 +3,6 @@
 # Disk Visualizer
 
 **Windows 10 and 11 · x64 · Version 3.5.0 · MIT**
-[download for Windows x64](https://github.com/USERNAME/disk-visualizer/releases/download/v3.5.0/Disk-Visualizer-Setup-3.5.0-x64.exe) · [All Files and SHA-256](https://github.com/USERNAME/disk-visualizer/releases/tag/v3.5.0)
 
 Find out where your disk space went. Disk Visualizer shows files and folders on an interactive map, identifies installed games and compares disk usage over time.
 
